@@ -1,4 +1,4 @@
-I build agent infrastructure at [Ablo](https://ablo.ai).
+I build agent infrastructure at [Ablo](https://abloatai.ai).
 
 I'm a CS student at KTH.
 
